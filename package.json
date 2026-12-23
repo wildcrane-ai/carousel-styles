@@ -1,0 +1,17 @@
+{
+  "name": "wildcrane-carousel-styles",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Open-source Agent Style Skills for Instagram (4:5) & Xiaohongshu (3:4) carousels",
+  "license": "MIT",
+  "scripts": {
+    "render": "node scripts/render-slides.mjs",
+    "fetch-fonts": "node scripts/fetch-fonts.mjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.25.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}

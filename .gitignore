@@ -1,0 +1,31 @@
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Dependencies & caches
+node_modules/
+.cache/
+.tmp/
+*.log
+
+# Local render outputs & downloaded font caches
+dist/
+out/
+renders/
+.font-cache/
+**/*.mp4
+**/*.webm
+
+# Maintainer-only / non-public demo & publish artifacts (never commit)
+evidence/
+**/evidence/
+showcase/
+**/showcase/
+.publish/
+.akb/
+*.local.json
+.env
+.env.*

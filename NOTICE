@@ -1,0 +1,28 @@
+WildCrane Carousel Styles
+Copyright (c) 2026 WildCrane
+
+Skills, TSX primitives, scripts, and sample decks in this repository are
+licensed under the MIT License (see LICENSE).
+
+Open-Source Font Attributions (SIL Open Font License 1.1)
+---------------------------------------------------------
+Font files are NOT committed to this repository; they are loaded at render time
+from public open-source CDNs (or optionally cached locally via `npm run fetch-fonts`
+into gitignored `.font-cache/`). All 15 referenced font families are licensed
+under the SIL Open Font License, Version 1.1 (https://openfontlicense.org/):
+
+1.  Inter — Rasmus Andersson (https://github.com/rsms/inter)
+2.  Inter Tight — Rasmus Andersson (https://github.com/rsms/inter)
+3.  Source Serif 4 — Adobe (https://github.com/adobe-fonts/source-serif)
+4.  Source Han Sans (思源黑体) — Adobe & Google (https://github.com/adobe-fonts/source-han-sans)
+5.  Noto Sans / Noto Sans SC / Noto Serif SC — Google & Adobe (https://github.com/notofonts / https://github.com/adobe-fonts/source-han-serif)
+6.  IBM Plex Sans — IBM Corp. (https://github.com/IBM/plex)
+7.  IBM Plex Serif — IBM Corp. (https://github.com/IBM/plex)
+8.  IBM Plex Mono — IBM Corp. (https://github.com/IBM/plex)
+9.  Barlow Condensed — Jeremy Tribby (https://github.com/jpt/barlow)
+10. Plus Jakarta Sans — Tokotype (https://github.com/tokotype/PlusJakartaSans)
+11. Newsreader — Production Type (https://github.com/productiontype/Newsreader)
+12. EB Garamond — Georg Duffner & Octavio Pardo (https://github.com/octaviopardo/EBGaramond12)
+13. Playfair Display — Claus Eggers Sørensen (https://github.com/clauseggers/Playfair-Display)
+14. Caveat — Impallari Type (https://github.com/googlefonts/caveat)
+15. La Belle Aurore — Kimberly Geswein (https://fonts.google.com/specimen/La+Belle+Aurore)

@@ -1,0 +1,22 @@
+# Layout & Rhythm
+
+Design every deck as a complete, self-contained print feature. Choose slide count (typically 6–10) and archetype order to serve the story rather than following a rigid template script.
+
+## Compositional Repertoire
+
+1. **Framed Print Cover (`FramedPrintCover`)**: `warmStock` paper, `DoubleRuleMasthead`, sharp `2px`-bordered white `FramedBox` containing oversized centered `CondensedHeadline` (`94–108px`, 2 lines), middle 2-up `SplitPhotoFrame` (`12px` gutter, `2px` ink borders), bottom solid-accent `FramedBox` with bold-accented `DeckStatement` (`54–62px`, 2–3 lines), and a single `2px` closing rule beneath.
+2. **Essay Opener (`EssayOpener`)**: `newsprint` paper, `SingleRuleMasthead`, a short 2–3 line `LeadInText` (`42–46px`, `~12–18` words) perched above a massive left-aligned `SerifHeadline` (`92–104px`, 2–3 lines ending cleanly with an em-dash or period), expansive lower paper space, and `ClosingRuleFooter`. Ideal as Slide 1 for pure essay decks or Slide 2 to open the argument after a framed cover.
+3. **Newsprint Editorial Essay (`NewsprintEssay`)**: The core **text-first** workhorse. `newsprint` paper, `SingleRuleMasthead`, large `SerifHeadline` (`70–78px`, 2–3 short lines) using `<em>` italics on contrast words, `52–68px` vertical pause, 2–3 airy left-aligned paragraphs in `ProseBlock` (`38–42px`, `gap: 36px`, `~70–95` words total), and `ClosingRuleFooter`.
+4. **Story with Supporting Photo (`StoryWithPhoto`)**: `newsprint` paper, `DoubleRuleMasthead`, oversized `SerifHeadline` (`76–84px`, 2–4 short lines), a crisp 2-line explanatory deck (`34–36px`, `~14–22` words), a sharp `0px` `PhotoFrame` (or labeled `SplitPhotoFrame` for before/after comparisons) below, and `DualCredits` underneath.
+5. **Photo Medallion Feature (`PhotoMedallionFeature`)**: `newsprint` paper, `DoubleRuleMasthead`, pairing a rectangular `0px` `PhotoFrame` with an overlapping `2px`-bordered `CircularMedallion` (`320–360px` diameter) in one of two orientations:
+   - *Photo-top*: Main photo upper half, medallion overlapping top-left corner, bold `SansHeadline` (`60–66px`, 2–4 lines) + crisp 2–3 line summary (`34–36px`) + `DualCredits` below.
+   - *Text-top*: Bold `SerifHeadline` (`70–78px`) + 2–3 line summary upper half (right margin slightly open for medallion), main photo lower half, medallion overlapping the photo's top-right corner + `DualCredits` below.
+6. **Full-Bleed Documentary Feature (`FullBleedFeature`)**: Use sparingly (at most 1–2 slides per deck, or as an alternate cover). Inside `<NewsprintPage surface="photo">`, place the full-bleed `<img>` and `<PhotoScrim />` as `position: absolute; inset: 0`, then wrap light `DoubleRuleMasthead`, optional `BrushHighlight` on 2–3 lead words of oversized `CondensedHeadline` (`92–104px`, `lineHeight: 1.04` when brushed, centered or left-aligned), an optional ultra-brief 1–2 line white summary (`34–36px`, or omit for pure cover impact), and light `DualCredits` or `ClosingRuleFooter` (`showSwipeArrow` on covers) in a `position: relative; zIndex: 2` flex column.
+7. **Broadsheet Closing (`BroadsheetClosing`)**: Self-contained synthesis—never a promo ad or "link in bio" stub. `warmStock` or `newsprint` paper, `DoubleRuleMasthead`, a solid-accent header strip or bold serif heading (`56–62px`), paired with **either** a clean `StructuredList` (3 numbered broadsheet takeaways at `40px` heading / `34px` one-sentence detail) **or** a single generous `FramedBox` synthesis essay (`38–40px`)—never cram both onto one page—anchored by `ClosingRuleFooter`.
+
+## Text-First Pacing & Soft Density
+
+- **Keep prose dominant and unhurried**: In a 7–9 slide deck, include at least 3–4 pure text or text-dominant slides (`EssayOpener`, `NewsprintEssay`, `BroadsheetClosing`). Large type (`38–42px`) + concise copy (`~70–95` words per essay slide) keeps reading authoritative yet airy on phones.
+- **One editorial beat per slide**: Never pack two ideas or two competing modules onto a single slide. Give headlines and prose wide margins (`104px` left/right), generous headline-to-body breathing (`52–68px`), and open paper above the footer.
+- **Prevent visual monotony**: Never stack more than two identical layouts back-to-back. Alternate pure-text `NewsprintEssay` pages with a `StoryWithPhoto`, `PhotoMedallionFeature`, or single `FullBleedFeature`.
+- **Protected footer floor**: Keep at least `72px` of clear paper above `ClosingRuleFooter` or `DualCredits` so prose never crowds the bottom rule.
