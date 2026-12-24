@@ -43,4 +43,4 @@ A transferable, text-first documentary issue-brief carousel Style Skill built fo
 ## Live Demo & WildCrane Studio
 
 - **Live demo**: [Contrast Issue Brief on WildCrane](https://wildcrane.ai/templates/carousels/contrast-issue-brief).
-- **Use in WildCrane**: Works standalone with any coding agent; in WildCrane you can calibrate this style to your brand baseline, adapt across channels, and refine real previews in chat from desktop or phone.
+- **Use in WildCrane**: Works standalone with any Skill-compatible AI agent; in WildCrane you can calibrate this style to your brand baseline, adapt across channels, and refine real previews in chat from desktop or phone.

@@ -42,4 +42,4 @@ Distills data journalism and trend reports into bold, high-contrast 4:5 editoria
 ## Live Demo & WildCrane Studio
 
 - **Live demo**: [Brutalist Data Editorial on WildCrane](https://wildcrane.ai/templates/carousels/brutalist-data-editorial).
-- **Use in WildCrane**: Works standalone with any coding agent; in WildCrane you can calibrate this style to your brand baseline, adapt across channels, and refine real previews in chat from desktop or phone.
+- **Use in WildCrane**: Works standalone with any Skill-compatible AI agent; in WildCrane you can calibrate this style to your brand baseline, adapt across channels, and refine real previews in chat from desktop or phone.

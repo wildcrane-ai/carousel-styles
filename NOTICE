@@ -8,7 +8,7 @@ Open-Source Font Attributions (SIL Open Font License 1.1)
 ---------------------------------------------------------
 Font files are NOT committed to this repository; they are loaded at render time
 from public open-source CDNs (or optionally cached locally via `npm run fetch-fonts`
-into gitignored `.font-cache/`). All 15 referenced font families are licensed
+into gitignored `.font-cache/`). All referenced font families are licensed
 under the SIL Open Font License, Version 1.1 (https://openfontlicense.org/):
 
 1.  Inter — Rasmus Andersson (https://github.com/rsms/inter)
@@ -26,3 +26,4 @@ under the SIL Open Font License, Version 1.1 (https://openfontlicense.org/):
 13. Playfair Display — Claus Eggers Sørensen (https://github.com/clauseggers/Playfair-Display)
 14. Caveat — Impallari Type (https://github.com/googlefonts/caveat)
 15. La Belle Aurore — Kimberly Geswein (https://fonts.google.com/specimen/La+Belle+Aurore)
+16. DM Sans — Colophon Foundry (https://github.com/googlefonts/dm-fonts)

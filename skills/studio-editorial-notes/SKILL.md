@@ -43,4 +43,4 @@ A crisp, high-authority studio-editorial carousel system for analytical breakdow
 ## Live Demo & WildCrane Studio
 
 - **Live demo**: [Studio Editorial Notes on WildCrane](https://wildcrane.ai/templates/carousels/studio-editorial-notes).
-- **Use in WildCrane**: Works standalone with any coding agent; in WildCrane you can calibrate this style to your brand baseline, adapt across channels, and refine real previews in chat from desktop or phone.
+- **Use in WildCrane**: Works standalone with any Skill-compatible AI agent; in WildCrane you can calibrate this style to your brand baseline, adapt across channels, and refine real previews in chat from desktop or phone.

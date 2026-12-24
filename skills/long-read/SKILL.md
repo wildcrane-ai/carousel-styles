@@ -48,4 +48,4 @@ A transferable, typography-first editorial carousel design system on tactile gra
 ## Live Demo & WildCrane Studio
 
 - **Live demo**: [Long-Read Editorial on WildCrane](https://wildcrane.ai/templates/carousels/long-read).
-- **Use in WildCrane**: Works standalone with any coding agent; in WildCrane you can calibrate this style to your brand baseline, adapt across channels, and refine real previews in chat from desktop or phone.
+- **Use in WildCrane**: Works standalone with any Skill-compatible AI agent; in WildCrane you can calibrate this style to your brand baseline, adapt across channels, and refine real previews in chat from desktop or phone.

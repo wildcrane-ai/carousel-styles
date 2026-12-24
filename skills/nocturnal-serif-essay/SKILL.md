@@ -40,4 +40,4 @@ A quiet, book-grade dark-mode carousel style built for **text-first, self-contai
 ## Live Demo & WildCrane Studio
 
 - **Live demo**: [Nocturnal Serif Essay on WildCrane](https://wildcrane.ai/templates/carousels/nocturnal-serif-essay).
-- **Use in WildCrane**: Works standalone with any coding agent; in WildCrane you can calibrate this style to your brand baseline, adapt across channels, and refine real previews in chat from desktop or phone.
+- **Use in WildCrane**: Works standalone with any Skill-compatible AI agent; in WildCrane you can calibrate this style to your brand baseline, adapt across channels, and refine real previews in chat from desktop or phone.

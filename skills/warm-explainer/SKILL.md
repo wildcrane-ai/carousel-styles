@@ -45,4 +45,4 @@ A transferable, magazine-grade animated explainer carousel design system on warm
 ## Live Demo & WildCrane Studio
 
 - **Live demo**: [Warm Animated Explainer on WildCrane](https://wildcrane.ai/templates/carousels/warm-explainer).
-- **Use in WildCrane**: Works standalone with any coding agent; in WildCrane you can calibrate this style to your brand baseline, adapt across channels, and refine real previews in chat from desktop or phone.
+- **Use in WildCrane**: Works standalone with any Skill-compatible AI agent; in WildCrane you can calibrate this style to your brand baseline, adapt across channels, and refine real previews in chat from desktop or phone.

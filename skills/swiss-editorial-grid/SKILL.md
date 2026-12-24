@@ -40,4 +40,4 @@ High-design, medium-density editorial carousel system built on pure `#FFFFFF` ca
 ## Live Demo & WildCrane Studio
 
 - **Live demo**: [Swiss Editorial Grid on WildCrane](https://wildcrane.ai/templates/carousels/swiss-editorial-grid).
-- **Use in WildCrane**: Works standalone with any coding agent; in WildCrane you can calibrate this style to your brand baseline, adapt across channels, and refine real previews in chat from desktop or phone.
+- **Use in WildCrane**: Works standalone with any Skill-compatible AI agent; in WildCrane you can calibrate this style to your brand baseline, adapt across channels, and refine real previews in chat from desktop or phone.

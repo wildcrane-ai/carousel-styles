@@ -44,4 +44,4 @@ A quiet, high-contrast **4:5 dark-magazine motion carousel** system where every 
 ## Live Demo & WildCrane Studio
 
 - **Live demo**: [Dark Editorial Motion on WildCrane](https://wildcrane.ai/templates/carousels/dark-editorial-motion).
-- **Use in WildCrane**: Works standalone with any coding agent; in WildCrane you can calibrate this style to your brand baseline, adapt across channels, and refine real previews in chat from desktop or phone.
+- **Use in WildCrane**: Works standalone with any Skill-compatible AI agent; in WildCrane you can calibrate this style to your brand baseline, adapt across channels, and refine real previews in chat from desktop or phone.

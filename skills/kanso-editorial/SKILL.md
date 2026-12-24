@@ -42,4 +42,4 @@ A serene, museum-grade editorial carousel system fusing **Japanese spatial restr
 ## Live Demo & WildCrane Studio
 
 - **Live demo**: [Kanso Editorial on WildCrane](https://wildcrane.ai/templates/carousels/kanso-editorial).
-- **Use in WildCrane**: Works standalone with any coding agent; in WildCrane you can calibrate this style to your brand baseline, adapt across channels, and refine real previews in chat from desktop or phone.
+- **Use in WildCrane**: Works standalone with any Skill-compatible AI agent; in WildCrane you can calibrate this style to your brand baseline, adapt across channels, and refine real previews in chat from desktop or phone.

@@ -40,4 +40,4 @@ An **English-first**, high-contrast, medium-density **documentary storytelling c
 ## Live Demo & WildCrane Studio
 
 - **Live demo**: [Documentary Story Split on WildCrane](https://wildcrane.ai/templates/carousels/docu-story-split).
-- **Use in WildCrane**: Works standalone with any coding agent; in WildCrane you can calibrate this style to your brand baseline, adapt across channels, and refine real previews in chat from desktop or phone.
+- **Use in WildCrane**: Works standalone with any Skill-compatible AI agent; in WildCrane you can calibrate this style to your brand baseline, adapt across channels, and refine real previews in chat from desktop or phone.

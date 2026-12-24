@@ -40,4 +40,4 @@ A high-density, light-mode visual system for explainers, system breakdowns, work
 ## Live Demo & WildCrane Studio
 
 - **Live demo**: [Diagram Cheatsheet on WildCrane](https://wildcrane.ai/templates/carousels/diagram-cheatsheet).
-- **Use in WildCrane**: Works standalone with any coding agent; in WildCrane you can calibrate this style to your brand baseline, adapt across channels, and refine real previews in chat from desktop or phone.
+- **Use in WildCrane**: Works standalone with any Skill-compatible AI agent; in WildCrane you can calibrate this style to your brand baseline, adapt across channels, and refine real previews in chat from desktop or phone.
